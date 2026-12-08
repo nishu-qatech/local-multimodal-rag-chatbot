@@ -1,0 +1,2 @@
+The demonstration library opens at 9:00 AM on weekdays.
+The demonstration library is closed on Sundays.
