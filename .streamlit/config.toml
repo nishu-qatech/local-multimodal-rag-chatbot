@@ -1,0 +1,4 @@
+[server]
+# Allow serving source documents from the ./static folder so that responses
+# can render clickable hyperlinks to the original files (app/static/<file>).
+enableStaticServing = true
