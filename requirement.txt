@@ -1,0 +1,2 @@
+# Use the existing dependency list as the single source of truth.
+-r requirements.txt

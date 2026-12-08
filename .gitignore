@@ -1,0 +1,45 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# IDE
+.vs/
+.vscode/
+.idea/
+
+# Vector store (regenerated from documents)
+vectorstore/
+
+# Uploaded documents (user data)
+documents/
+
+# Environment variables
+.env
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Session notes
+SESSION_NOTES.md
+
+# Generated source copies, OCR images and runtime logs
+static/
+*.log
+
+# Credentials and local configuration
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Local experiment outputs
+TEST_RESULTS.md
+TEST_RESULTS_NEW.md
